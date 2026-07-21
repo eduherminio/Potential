@@ -29,7 +29,7 @@ const int seeMaterial[12] = {88, 322, 284, 479, 1346, 12000, -88, -322, -284, -4
 
 // Game Phase Scores
 TUNE_INT opening_phase_score = 7756;
-TUNE_INT endgame_phase_score = 533;
+const int endgame_phase_score = 0;
 
 TUNE_INT MG_PAWN_MAT = 52;
 TUNE_INT MG_KNIGHT_MAT = 357;
